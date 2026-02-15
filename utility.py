@@ -16,11 +16,11 @@ def fetch_groq_models(api_key, log):
     available = {m["id"] for m in r.json()["data"]}
     preferred = [
        "llama-3.3-70b-versatile",
+       "qwen/qwen3-32b",
+       "qwen/qwen3-14b-instant",
        "llama-3.3-70b-instant",
        "llama-3.1-70b-versatile",
        "llama-3.1-8b-instant",
-       "qwen/qwen3-32b",
-       "qwen/qwen3-14b-instant",
        "mistral/mistral-7b-instruct",
        "mistral/mistral-7b-v0.1",
        "falcon/falcon-40b-instruct"
