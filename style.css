@@ -1,0 +1,94 @@
+/* Central main column */
+.main-col {
+    width: 100%;
+    max-width: 800px; /* central content width */
+    margin: 0 auto;
+    padding-bottom: 1.5rem; /* space for footer */
+}
+
+/* Backend log box */
+.backend-box {
+    background-color: #0b1f0b;
+    color: #7CFC90;
+    font-family: monospace;
+    font-size: 12px;
+    padding: 8px;
+    border-radius: 4px;
+    margin-top: 1rem;
+}
+
+/* Job cards */
+.job-divider {
+    border-top: 1px solid #dddddd;
+    margin: 1rem 0;
+}
+
+.big-title {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.opinion {
+    color: #9ca3af;
+    font-size: 13px;
+    font-style: italic;
+    margin-top: 0.3rem;
+}
+
+/* Buttons */
+.pretty button {
+    background-color: #2563eb;
+    color: white;
+    border-radius: 8px;
+    padding: 0.4rem 1.4rem;
+    width: 100%;
+}
+
+.pretty button:hover {
+    background-color: #1e40af;
+}
+
+/* Align OK/RESET buttons with dropdown/selectbox */
+div.stButton > button {
+    margin-top: 0.25rem;   /* vertically align with selectbox */
+    height: 38px;          /* match default height of input/selectbox */
+    width: 100%;           /* fill column */
+    background-color: #2563eb;
+    color: white;
+    border-radius: 8px;
+    padding: 0.2rem 1rem;
+}
+
+div.stButton > button:hover {
+    background-color: #1e40af;
+}
+
+/* Footer aligned with main column */
+.app-footer {
+    width: 100%;           /* full width of .main-col */
+    padding: 0.8rem 0;     /* remove horizontal padding to align with content */
+    border-top: 1px solid #e5e7eb;
+    font-size: 13px;
+    color: #6b7280;
+    text-align: right;
+    margin-top: 2rem;
+    opacity: 1 !important;  /* force full visibility */
+}
+
+/* Footer links */
+.app-footer a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.app-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile tweaks */
+@media (max-width: 640px) {
+    .app-footer {
+        text-align: center;
+        font-size: 12px;
+    }
+}
