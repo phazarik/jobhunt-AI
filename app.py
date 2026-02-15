@@ -8,12 +8,10 @@ from prompt import GROQ_PROMPT
 st.set_page_config(page_title="INSPIRE Job Hunt", layout="wide")
 
 # ---------------------------- Load CSS ----------------------------
-with open("style.css") as f:
-    st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
+with open("style.css") as f:  st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
 
 # ---------------------------- Session state ----------------------------
-if "groq_ok" not in st.session_state:
-    st.session_state.groq_ok = False
+if "groq_ok" not in st.session_state: st.session_state.groq_ok = False
 
 # ---------------------------- Layout wrapper ----------------------------
 st.markdown('<div class="page-wrapper">', unsafe_allow_html=True)
@@ -96,7 +94,7 @@ with main_col:
 
                     collected = []
                     for job in jobs:
-                        if len(collected) >= 5: break
+                        #if len(collected) >= 5: break ##debug mode
                         title, institute, desc, url = extract_text(job)
                         if not desc: continue
                         try:
@@ -113,8 +111,7 @@ with main_col:
                         except Exception:
                             update_backend()
                             continue
-                        if r.get("match"):
-                            collected.append((r, title, institute, url))
+                        if r.get("match"): collected.append((r, title, institute, url))
                         update_backend()
 
                     collected.sort(key=lambda x: parse_deadline(x[0].get("deadline")))
