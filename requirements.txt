@@ -1,3 +1,4 @@
 streamlit==1.54.0
 requests==2.32.5
 groq==1.0.0
+beautifulsoup4
